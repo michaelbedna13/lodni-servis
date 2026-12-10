@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Carib Yacht Sailing — leták A4</title>
+<style>
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Light.woff2)format("woff2");font-weight:300}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Regular.woff2)format("woff2");font-weight:400}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Medium.woff2)format("woff2");font-weight:500}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-SemiBold.woff2)format("woff2");font-weight:600}
+
+:root{
+  --paper:#F7F5F1; --paper2:#EFECE6; --ink:#121A1C; --deep:#0B1214;
+  --muted:#626D6F; --mutedD:#9AA7A8; --line:#DCD7CE; --lineD:#232E30; --brass:#A17C4B; --brass-text:#84663E; --brassS:#C4A379;
+}
+*{box-sizing:border-box;margin:0}
+@page{ size:A4; margin:0 }
+html,body{width:210mm}
+body{
+  font-family:Nohemi,sans-serif; color:var(--ink); background:var(--paper);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  -webkit-font-smoothing:antialiased;
+}
+.page{
+  width:210mm; height:297mm; overflow:hidden; position:relative;
+  display:flex; flex-direction:column; background:var(--paper);
+}
+img{display:block}
+
+/* ---------- HERO ---------- */
+.hero{position:relative; height:90mm; flex:none; overflow:hidden; background:var(--deep)}
+.hero img{width:100%; height:100%; object-fit:cover; object-position:center 52%}
+.hero::after{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(174deg,rgba(11,18,20,.93) 0%,rgba(11,18,20,.60) 32%,rgba(11,18,20,.46) 52%,rgba(11,18,20,.82) 78%,rgba(11,18,20,.93) 100%);
+}
+.hero__in{position:absolute; inset:0; z-index:2; padding:10mm 14mm 11mm; display:flex; flex-direction:column; justify-content:space-between; color:var(--paper)}
+.brand{display:flex; align-items:center; gap:3.4mm}
+.brand__mark{
+  width:11mm; height:11mm; border:.5mm solid rgba(247,245,241,.85); border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:3.5mm; font-weight:600; letter-spacing:.3mm;
+}
+.brand__t{font-size:4.3mm; font-weight:600; letter-spacing:-.04mm; line-height:1.25}
+.brand__s{font-size:2.9mm; font-weight:300; color:rgba(247,245,241,.72); letter-spacing:.15mm}
+.hero h1{font-size:12.4mm; line-height:1.02; letter-spacing:-.55mm; font-weight:500; max-width:150mm}
+.hero__lead{margin-top:4.2mm; font-size:4.1mm; line-height:1.45; font-weight:300; color:rgba(247,245,241,.88); max-width:132mm}
+
+/* ---------- STATEMENT ---------- */
+.band{padding:7mm 14mm 6mm; border-bottom:.25mm solid var(--line)}
+.band p{font-size:5.4mm; line-height:1.3; font-weight:300; letter-spacing:-.18mm; max-width:170mm}
+.band strong{font-weight:500}
+
+/* ---------- SERVICES ---------- */
+.svc{padding:6.5mm 14mm 0; display:grid; grid-template-columns:repeat(3,1fr); gap:7mm; flex:1 1 auto}
+.card{display:flex; flex-direction:column}
+.card__img{width:100%; height:28mm; object-fit:cover; object-position:center 38%; background:var(--paper2); border-radius:.6mm}
+.card__n{margin-top:4.5mm; font-size:2.5mm; font-weight:500; letter-spacing:.9mm; text-transform:uppercase; color:var(--brass-text)}
+.card h2{margin-top:2.2mm; font-size:4.6mm; line-height:1.18; letter-spacing:-.18mm; font-weight:500; min-height:10.9mm}
+.card p{margin-top:2.2mm; font-size:3.1mm; line-height:1.45; color:var(--muted)}
+.card ul{margin-top:3.2mm; padding:0; list-style:none; border-top:.25mm solid var(--line)}
+.card li{
+  padding:1.7mm 0; border-bottom:.25mm solid var(--line);
+  font-size:3mm; line-height:1.3; display:flex; gap:2.2mm; align-items:baseline;
+}
+.card li::before{content:""; width:1.1mm; height:1.1mm; border-radius:50%; background:var(--brass); opacity:.7; flex:none; transform:translateY(-.4mm)}
+
+/* ---------- WHY ---------- */
+.why{margin:6mm 14mm 0; padding:4.5mm 0 0; border-top:.25mm solid var(--line); display:grid; grid-template-columns:repeat(3,1fr); gap:7mm}
+.why div{font-size:3mm; line-height:1.4; color:var(--muted)}
+.why b{display:block; font-size:3.3mm; font-weight:500; color:var(--ink); margin-bottom:1.2mm; letter-spacing:-.08mm}
+
+/* ---------- CONTACT ---------- */
+.foot{
+  margin-top:6mm; flex:none; background:var(--deep); color:var(--paper);
+  padding:8mm 14mm 7.5mm; display:flex; justify-content:space-between; align-items:flex-end; gap:10mm;
+}
+.foot__k{font-size:2.5mm; font-weight:500; letter-spacing:.9mm; text-transform:uppercase; color:var(--brassS)}
+.foot h3{margin-top:3mm; font-size:5.6mm; font-weight:500; letter-spacing:-.22mm; line-height:1.2; max-width:92mm}
+.tel{display:block; margin-top:4mm; font-size:9.4mm; font-weight:500; letter-spacing:-.4mm; line-height:1; color:#fff}
+.foot__r{text-align:right; font-size:3.1mm; line-height:1.62; color:var(--mutedD); flex:none}
+.foot__r b{display:block; color:var(--paper); font-weight:500; font-size:3.5mm; margin-bottom:1.4mm; letter-spacing:-.06mm}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <img src="../assets/img/salon.jpg" alt="">
+    <div class="hero__in">
+      <div class="brand">
+        <div class="brand__mark">CY</div>
+        <div>
+          <div class="brand__t">Carib Yacht Sailing</div>
+          <div class="brand__s">Lodní čalounění &amp; interiéry · Brno</div>
+        </div>
+      </div>
+      <div>
+        <h1>Lodní čalounění,<br>interiéry a servis.</h1>
+        <p class="hero__lead">Dílna, kde se plachty, kapotáže a vnitřky lodí pořád dělají rukama. Zaměříme u vaší lodi, ušijeme a vyrobíme u nás, osadíme zpátky na místě.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="band">
+    <p>Loď nemá sériové díly. Každá je jiná — a všechno na ní pracuje: sůl, slunce, vlhko a čas. <strong>Proto u nás nekupujeme nic hotového.</strong></p>
+  </section>
+
+  <section class="svc">
+    <article class="card">
+      <img class="card__img" src="../assets/img/kapotaz.jpg" alt="">
+      <p class="card__n">01 — Čalounění</p>
+      <h2>Všechno, co se na lodi šije.</h2>
+      <p>Průmyslové stroje a materiály, které snesou sůl, UV i trvalé mokro.</p>
+      <ul>
+        <li>Matrace, sedačky a opěráky</li>
+        <li>Polstrování kokpitu</li>
+        <li>Kapotáže, bimini, sprayhoody</li>
+        <li>Krycí a zimní plachty</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img class="card__img" src="../assets/img/kuchynka.jpg" alt="">
+      <p class="card__n">02 — Interiéry</p>
+      <h2>Od jedné police po celou kajutu.</h2>
+      <p>Masiv, překližka, dýha i teak. Lícujeme přímo na lodi, na milimetr.</p>
+      <ul>
+        <li>Nábytek a obložení</li>
+        <li>Teakové a laminátové podlahy</li>
+        <li>Úložné prostory na míru</li>
+        <li>Opravy dřeva a dýhy</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <img class="card__img" src="../assets/img/trup-strikani.jpg" alt="">
+      <p class="card__n">03 — Servis</p>
+      <h2>Aby loď na jaře jen sjela na vodu.</h2>
+      <p>Zazimování, odzimování a všechno mezi tím. Přebereme loď na konci sezony.</p>
+      <ul>
+        <li>Předsezonní a posezonní servis</li>
+        <li>Broušení trupu a antifouling</li>
+        <li>Leštění a renovace gelcoatu</li>
+        <li>Kontrola před sezonou</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="why">
+    <div><b>Jedna dílna</b>Nemusíte shánět zvlášť čalouníka, truhláře a lodní servis.</div>
+    <div><b>Materiály na moře</b>Tkaniny a dřevo, které drží barvu na slunci a neplesniví ve vlhku.</div>
+    <div><b>Přijedeme za lodí</b>Míry bereme na místě. Hotové díly přivezeme a osadíme.</div>
+  </section>
+
+  <footer class="foot">
+    <div>
+      <p class="foot__k">Nezávazná konzultace</p>
+      <h3>Řekněte nám, co vaše loď potřebuje.</h3>
+      <span class="tel">+420 737 168 072</span>
+    </div>
+    <div class="foot__r">
+      <b>Ing. Pavel Strašil</b>
+      Carib Yacht Sailing s.r.o.<br>
+      Šeříkova 32, 637 00 Brno<br>
+      IČO 28293401
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

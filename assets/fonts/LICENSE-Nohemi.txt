@@ -1,0 +1,10 @@
+NOHEMI (TM) — End User License Agreement
+Autor / Author: Rajesh Rajput <rajputrajesh_448@yahoo.com>
+
+Souhrn licence (plné znění viz Nohemi-EULA.pdf):
+  - Písmo je freeware. Lze jej volne uzivat pro osobni i KOMERCNI projekty.
+  - Soubory pisma NESMI byt upravovany bez pisemneho souhlasu autora.
+    -> Z tohoto duvodu jsou zde ulozeny PUVODNI, NEUPRAVENE soubory .woff2
+       (zadny subsetting). Pri jakekoli budouci optimalizaci na tento bod pozor.
+  - Autor neruci za skody vznikle uzitim pisma.
+  - Veskera ostatni prava zustavaji autorovi.
