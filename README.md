@@ -8,6 +8,7 @@ index.html                     prezentační web (jedna stránka)
 assets/css/site.css            design systém a styly
 assets/fonts/                  Nohemi (woff2) + licence
 assets/img/                    fotky: .webp (responzivní) + .jpg (fallback)
+assets/js/site.js              jemné odkrývání při scrollu
 letak/letak.html               zdroj letáku A4
 letak/Carib-Yacht-Sailing-letak-A4.pdf   hotový leták k tisku
 letak/prezentace.html          zdroj osobní prezentace (4 strany A5)

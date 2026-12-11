@@ -14,10 +14,11 @@
 <meta property="og:description" content="Lodní čalounění, kapotáže, interiéry ze dřeva a péče o trup. Brno.">
 <meta property="og:image" content="assets/img/dilna-siti.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2322302A'/%3E%3Ctext x='16' y='21.5' font-family='Helvetica,Arial,sans-serif' font-size='13' font-weight='600' fill='%23F2EEE6' text-anchor='middle'%3ECY%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322302A'/%3E%3Ctext x='16' y='21.5' font-family='Helvetica,Arial,sans-serif' font-size='13' font-weight='600' fill='%23F0F1EC' text-anchor='middle'%3ECY%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/Nohemi-Medium.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Nohemi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#sluzby">Přeskočit na obsah</a>
@@ -32,102 +33,94 @@
         <a href="#kontakt">Kontakt</a>
       </div>
     </nav>
-    <figure class="hero__fig">
-      <div class="frame"><picture><source type="image/webp" srcset="assets/img/dilna-siti-480.webp 480w, assets/img/dilna-siti-960.webp 960w, assets/img/dilna-siti-1600.webp 1600w" sizes="(min-width: 1180px) 1084px, calc(100vw - 48px)"><img src="assets/img/dilna-siti.jpg" alt="Černobílá fotografie: šití plachtoviny na průmyslovém šicím stroji v dílně" width="1600" height="1163" fetchpriority="high" style="object-position:center 40%"></picture></div>
-      <figcaption>Z&nbsp;archivu dílny</figcaption>
-    </figure>
-    <div class="hero__text">
-      <h1>Čalounění, interiéry<br>a&nbsp;servis lodí.</h1>
-      <p class="hero__who">Pavel Strašil, Brno</p>
-      <p class="hero__cta"><a class="btn btn--light" href="tel:+420737168072">Zavolat</a><a class="btn btn--ghost" href="mailto:strasilpavel@seznam.cz">Napsat e-mail</a></p>
+    <div class="hero__grid">
+      <div class="hero__text">
+        <h1 data-rv>Čalounění, interiéry a&nbsp;servis lodí.</h1>
+        <p class="hero__who" data-rv style="--d:120ms">Pavel Strašil, Brno</p>
+        <p class="hero__cta" data-rv style="--d:200ms"><a class="btn btn--light sq" href="tel:+420737168072">Zavolat</a><a class="btn btn--ghost sq" href="mailto:strasilpavel@seznam.cz">Napsat e-mail</a></p>
+      </div>
+      <figure class="hero__fig">
+        <div class="frame sq" data-rv style="--d:80ms"><picture><source type="image/webp" srcset="assets/img/dilna-siti-480.webp 480w, assets/img/dilna-siti-960.webp 960w, assets/img/dilna-siti-1600.webp 1600w" sizes="(min-width: 1000px) 560px, calc(100vw - 48px)"><img src="assets/img/dilna-siti.jpg" alt="Černobílá fotografie: šití plachtoviny na průmyslovém šicím stroji v dílně" width="1600" height="1163" fetchpriority="high" style="object-position:58% 40%"></picture></div>
+        <figcaption>Z&nbsp;archivu dílny</figcaption>
+      </figure>
     </div>
   </div>
 </header>
 
 <main>
 <section class="light sec" id="sluzby" aria-labelledby="sluzby-h">
-  <div class="wrap">
-    <h2 id="sluzby-h" class="h-xl">S&nbsp;čím vám pomůžu.</h2>
-    <p class="lead">Šiju lodní čalounění a&nbsp;kapotáže, stavím interiéry ze dřeva a&nbsp;starám se o&nbsp;trupy. Za ta léta mi rukama prošly plachetnice i&nbsp;motorovky, nové i&nbsp;pořádně unavené. Vím, co na vodě vydrží a&nbsp;co se rozpadne po první sezóně.</p>
-    <div class="svcs">
-    <article class="svc">
-      <div class="frame svc__img"><picture><source type="image/webp" srcset="assets/img/salon-retro-480.webp 480w, assets/img/salon-retro-960.webp 960w, assets/img/salon-retro-1600.webp 1600w" sizes="(min-width: 760px) 220px, 100vw"><img src="assets/img/salon-retro.jpg" alt="Salon s&nbsp;tyrkysovým čalouněním a&nbsp;mahagonovým obložením" width="1600" height="1158" loading="lazy" decoding="async" style="object-position:center"></picture></div>
-      <div class="svc__body">
-        <h3>Čalounění a&nbsp;plachtovina</h3>
-        <p>Šité na míru z&nbsp;látek, kterým nevadí voda, sůl ani slunce.</p>
-        <ul>
-          <li>Matrace a&nbsp;sedáky</li>
-          <li>Polstrování kokpitu</li>
-          <li>Kapotáže a&nbsp;kočárky</li>
-          <li>Bimini a&nbsp;sprayhoody</li>
-          <li>Krycí plachty</li>
-        </ul>
+  <div class="wrap split">
+    <div class="split__aside">
+      <div class="sticky">
+        <h2 id="sluzby-h" class="h-xl" data-rv>S&nbsp;čím vám pomůžu.</h2>
+        <p class="lead" data-rv style="--d:100ms">Šiju lodní čalounění a&nbsp;kapotáže, stavím interiéry ze dřeva a&nbsp;starám se o&nbsp;trupy. Za ta léta mi rukama prošly plachetnice i&nbsp;motorovky, nové i&nbsp;pořádně unavené. Vím, co na vodě vydrží a&nbsp;co se rozpadne po první sezóně.</p>
       </div>
-    </article>
-    <article class="svc">
-      <div class="frame svc__img"><picture><source type="image/webp" srcset="assets/img/kuchynka-480.webp 480w, assets/img/kuchynka-960.webp 960w" sizes="(min-width: 760px) 220px, 100vw"><img src="assets/img/kuchynka.jpg" alt="Lodní kuchyňka s&nbsp;dřevěným obložením a&nbsp;kulatými okénky" width="1030" height="1448" loading="lazy" decoding="async" style="object-position:20% 40%"></picture></div>
-      <div class="svc__body">
-        <h3>Interiéry ze dřeva</h3>
-        <p>Opravím, co jde zachránit. Nové postavím podle zaměření.</p>
-        <ul>
-          <li>Obložení a&nbsp;skříňky</li>
-          <li>Schody a&nbsp;dvířka</li>
-          <li>Teakové podlahy</li>
-          <li>Renovace interiérů</li>
-          <li>Nábytek na míru</li>
-        </ul>
-      </div>
-    </article>
-    <article class="svc">
-      <div class="frame svc__img"><picture><source type="image/webp" srcset="assets/img/trup-strikani-480.webp 480w, assets/img/trup-strikani-960.webp 960w, assets/img/trup-strikani-1458.webp 1458w" sizes="(min-width: 760px) 220px, 100vw"><img src="assets/img/trup-strikani.jpg" alt="Stříkání trupu plachetnice na souši" width="1458" height="1028" loading="lazy" decoding="async" style="object-position:center"></picture></div>
-      <div class="svc__body">
-        <h3>Trup a&nbsp;sezóna</h3>
-        <p>Péče o&nbsp;loď před sezónou i&nbsp;po ní.</p>
-        <ul>
-          <li>Zazimování</li>
-          <li>Příprava na sezónu</li>
-          <li>Broušení a&nbsp;nátěry</li>
-          <li>Antifouling</li>
-          <li>Leštění trupu</li>
-        </ul>
-      </div>
-    </article>
+    </div>
+    <div class="split__main">
+      <article class="svc">
+        <div class="frame sq svc__img" data-rv><picture><source type="image/webp" srcset="assets/img/salon-retro-480.webp 480w, assets/img/salon-retro-960.webp 960w, assets/img/salon-retro-1600.webp 1600w" sizes="(min-width: 1000px) 600px, calc(100vw - 48px)"><img src="assets/img/salon-retro.jpg" alt="Salon s&nbsp;tyrkysovým čalouněním a&nbsp;mahagonovým obložením" width="1600" height="1158" loading="lazy" decoding="async" style="object-position:center 60%"></picture></div>
+        <div data-rv>
+          <h3>Čalounění a&nbsp;plachtovina</h3>
+          <p>Šité na míru z&nbsp;látek, kterým nevadí voda, sůl ani slunce.</p>
+          <ul><li>Matrace a&nbsp;sedáky</li><li>Polstrování kokpitu</li><li>Kapotáže a&nbsp;kočárky</li><li>Bimini a&nbsp;sprayhoody</li><li>Krycí plachty</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="frame sq svc__img" data-rv><picture><source type="image/webp" srcset="assets/img/kuchynka-480.webp 480w, assets/img/kuchynka-960.webp 960w" sizes="(min-width: 1000px) 600px, calc(100vw - 48px)"><img src="assets/img/kuchynka.jpg" alt="Lodní kuchyňka s&nbsp;dřevěným obložením a&nbsp;kulatými okénky" width="1030" height="1448" loading="lazy" decoding="async" style="object-position:30% 25%"></picture></div>
+        <div data-rv>
+          <h3>Interiéry ze dřeva</h3>
+          <p>Opravím, co jde zachránit. Nové postavím podle zaměření.</p>
+          <ul><li>Obložení a&nbsp;skříňky</li><li>Schody a&nbsp;dvířka</li><li>Teakové podlahy</li><li>Renovace interiérů</li><li>Nábytek na míru</li></ul>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="frame sq svc__img" data-rv><picture><source type="image/webp" srcset="assets/img/trup-strikani-480.webp 480w, assets/img/trup-strikani-960.webp 960w, assets/img/trup-strikani-1458.webp 1458w" sizes="(min-width: 1000px) 600px, calc(100vw - 48px)"><img src="assets/img/trup-strikani.jpg" alt="Stříkání trupu plachetnice na souši" width="1458" height="1028" loading="lazy" decoding="async" style="object-position:center 45%"></picture></div>
+        <div data-rv>
+          <h3>Trup a&nbsp;sezóna</h3>
+          <p>Péče o&nbsp;loď před sezónou i&nbsp;po ní.</p>
+          <ul><li>Zazimování</li><li>Příprava na sezónu</li><li>Broušení a&nbsp;nátěry</li><li>Antifouling</li><li>Leštění trupu</li></ul>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="light sec sec--tight" id="archiv" aria-labelledby="archiv-h">
+<section class="light sec sec--archive" id="archiv" aria-labelledby="archiv-h">
   <div class="wrap">
-    <h2 id="archiv-h" class="h-l">Z&nbsp;archivu dílny.</h2>
+    <h2 id="archiv-h" class="h-l" data-rv>Z&nbsp;archivu dílny.</h2>
     <div class="archive">
-      <figure class="archive__wide">
-        <div class="frame"><picture><source type="image/webp" srcset="assets/img/trup-stavba-480.webp 480w, assets/img/trup-stavba-960.webp 960w, assets/img/trup-stavba-1600.webp 1600w" sizes="(min-width: 1180px) 1084px, calc(100vw - 48px)"><img src="assets/img/trup-stavba.jpg" alt="Plachetnice na kozách během přípravy trupu na nový nátěr" width="1600" height="1140" loading="lazy" decoding="async" style="object-position:center 55%"></picture></div>
+      <figure class="archive__big">
+        <div class="frame sq" data-rv><picture><source type="image/webp" srcset="assets/img/trup-stavba-480.webp 480w, assets/img/trup-stavba-960.webp 960w, assets/img/trup-stavba-1600.webp 1600w" sizes="(min-width: 760px) 66vw, calc(100vw - 48px)"><img src="assets/img/trup-stavba.jpg" alt="Plachetnice na kozách během přípravy trupu na nový nátěr" width="1600" height="1140" loading="lazy" decoding="async" style="object-position:center 55%"></picture></div>
         <figcaption>Příprava trupu na nový nátěr</figcaption>
       </figure>
-      <figure>
-        <div class="frame"><picture><source type="image/webp" srcset="assets/img/kapotaz-480.webp 480w, assets/img/kapotaz-960.webp 960w, assets/img/kapotaz-1600.webp 1600w" sizes="(min-width: 760px) 530px, calc(100vw - 48px)"><img src="assets/img/kapotaz.jpg" alt="Krémová kapotáž kokpitu na motorové lodi" width="1600" height="1080" loading="lazy" decoding="async" style="object-position:25% 60%"></picture></div>
-        <figcaption>Kapotáž motorové lodi</figcaption>
-      </figure>
-      <figure>
-        <div class="frame"><picture><source type="image/webp" srcset="assets/img/truhlarina-480.webp 480w, assets/img/truhlarina-900.webp 900w" sizes="(min-width: 760px) 530px, calc(100vw - 48px)"><img src="assets/img/truhlarina.jpg" alt="Dřevěné schody do kajuty" width="900" height="1393" loading="lazy" decoding="async" style="object-position:center 70%"></picture></div>
-        <figcaption>Schody do kajuty</figcaption>
-      </figure>
+      <div class="archive__col">
+        <figure>
+          <div class="frame sq" data-rv style="--d:100ms"><picture><source type="image/webp" srcset="assets/img/kapotaz-480.webp 480w, assets/img/kapotaz-960.webp 960w, assets/img/kapotaz-1600.webp 1600w" sizes="(min-width: 760px) 34vw, calc(100vw - 48px)"><img src="assets/img/kapotaz.jpg" alt="Krémová kapotáž kokpitu na motorové lodi" width="1600" height="1080" loading="lazy" decoding="async" style="object-position:25% 60%"></picture></div>
+          <figcaption>Kapotáž motorové lodi</figcaption>
+        </figure>
+        <figure>
+          <div class="frame sq" data-rv style="--d:180ms"><picture><source type="image/webp" srcset="assets/img/truhlarina-480.webp 480w, assets/img/truhlarina-900.webp 900w" sizes="(min-width: 760px) 34vw, calc(100vw - 48px)"><img src="assets/img/truhlarina.jpg" alt="Dřevěné schody do kajuty" width="900" height="1393" loading="lazy" decoding="async" style="object-position:center 70%"></picture></div>
+          <figcaption>Schody do kajuty</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="dark contact" id="kontakt" aria-labelledby="kontakt-h">
-  <div class="contact__img"><picture><source type="image/webp" srcset="assets/img/salon-960.webp 960w, assets/img/salon-1600.webp 1600w, assets/img/salon-2000.webp 2000w" sizes="100vw"><img src="assets/img/salon.jpg" alt="Moderní salon jachty s&nbsp;modrým čalouněním a&nbsp;teakovým stolem" width="1600" height="721" loading="lazy" decoding="async" style="object-position:center 55%"></picture></div>
-  <div class="wrap contact__in">
-    <h2 id="kontakt-h" class="h-l">Ozvěte se, domluvíme se.</h2>
-    <p class="lead">Na každou loď si udělám čas. Probereme, co potřebujete, a&nbsp;navrhnu řešení přímo pro ni, ať jde o&nbsp;jednu matraci, nebo celý interiér.</p>
-    <address class="card">
+  <div class="wrap">
+    <div class="frame sq contact__img" data-rv><picture><source type="image/webp" srcset="assets/img/salon-960.webp 960w, assets/img/salon-1600.webp 1600w, assets/img/salon-2000.webp 2000w" sizes="(min-width: 1180px) 1084px, calc(100vw - 48px)"><img src="assets/img/salon.jpg" alt="Moderní salon jachty s&nbsp;modrým čalouněním a&nbsp;teakovým stolem" width="1600" height="721" loading="lazy" decoding="async" style="object-position:center 55%"></picture></div>
+    <div class="contact__grid">
       <div>
+        <h2 id="kontakt-h" class="h-l" data-rv>Ozvěte se, domluvíme se.</h2>
+        <p class="lead" data-rv style="--d:100ms">Na každou loď si udělám čas. Probereme, co potřebujete, a&nbsp;navrhnu řešení přímo pro ni, ať jde o&nbsp;jednu matraci, nebo celý interiér.</p>
+      </div>
+      <address class="card sq" data-rv style="--d:160ms">
         <p class="card__name">Pavel Strašil</p>
         <p class="card__main"><a href="tel:+420737168072">+420 737 168 072</a><br><a href="mailto:strasilpavel@seznam.cz">strasilpavel@seznam.cz</a></p>
-      </div>
-      <p class="card__co">Carib Yacht Sailing s.r.o.<br>Šeříkova 32, 637&nbsp;00 Brno<br>IČO 28293401</p>
-    </address>
+        <p class="card__co">Carib Yacht Sailing s.r.o.<br>Šeříkova 32, 637&nbsp;00 Brno<br>IČO 28293401</p>
+      </address>
+    </div>
   </div>
 </section>
 </main>
@@ -146,5 +139,6 @@
   "image":"assets/img/dilna-siti.jpg"
 }
 </script>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
