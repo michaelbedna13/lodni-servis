@@ -6,7 +6,6 @@ Statický web — žádný build, žádné závislosti. Stačí nahrát na hosti
 ```
 index.html                     prezentační web (jedna stránka)
 assets/css/site.css            design systém a styly
-assets/js/site.js              hlavička při scrollu + postupné odkrývání
 assets/fonts/                  Nohemi (woff2) + licence
 assets/img/                    fotky: .webp (responzivní) + .jpg (fallback)
 letak/letak.html               zdroj letáku A4
