@@ -11,6 +11,10 @@ assets/fonts/                  Nohemi (woff2) + licence
 assets/img/                    fotky: .webp (responzivní) + .jpg (fallback)
 letak/letak.html               zdroj letáku A4
 letak/Carib-Yacht-Sailing-letak-A4.pdf   hotový leták k tisku
+letak/prezentace.html          zdroj osobní prezentace (4 strany A5)
+letak/Pavel-Strasil-Carib-Yacht-Sailing-A5.pdf   prezentace k posílání (A5)
+letak/Pavel-Strasil-Carib-Yacht-Sailing-A4.pdf   totéž ve velikosti A4
+letak/build-pdf.js             vygeneruje všechna PDF
 ```
 
 ## Spuštění lokálně
@@ -26,6 +30,12 @@ nedoporučuji — prohlížeč pak kvůli CORS neumí načíst písmo.
 
 Nahrát celý obsah složky na hosting (kořen domény). Funguje na jakémkoli
 statickém hostingu — Netlify, Vercel, GitHub Pages i běžný FTP webhosting.
+
+## Osobní prezentace
+
+Čtyřstránkové PDF, které Pavel posílá e-mailem nebo přes WhatsApp:
+obálka, představení a služby, ukázky práce, postup a kontakt. Navržené v A5;
+A4 verze je totéž zvětšené o √2 (A4 i A5 mají stejný poměr stran).
 
 ## Leták
 

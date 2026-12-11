@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Pavel Strašil — Carib Yacht Sailing — prezentace</title>
+<style>
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Light.woff2)format("woff2");font-weight:300}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Regular.woff2)format("woff2");font-weight:400}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-Medium.woff2)format("woff2");font-weight:500}
+@font-face{font-family:Nohemi;src:url(../assets/fonts/Nohemi-SemiBold.woff2)format("woff2");font-weight:600}
+
+:root{
+  --paper:#F7F5F1; --paper2:#EFECE6; --ink:#121A1C; --deep:#0B1214;
+  --muted:#626D6F; --mutedD:#9AA7A8; --line:#DCD7CE; --lineD:#263133;
+  --brass:#A17C4B; --brassT:#84663E; --brassS:#C4A379;
+  --m:12mm;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{margin:0}
+body{font-family:Nohemi,sans-serif;color:var(--ink);background:var(--paper);
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-font-smoothing:antialiased}
+img{display:block}
+ul{list-style:none}
+
+/* ---- A5 page ---- */
+.page{width:148mm;height:210mm;overflow:hidden;position:relative;background:var(--paper);
+  display:flex;flex-direction:column;break-after:page}
+.page:last-child{break-after:auto}
+.pad{padding:var(--m)}
+
+.brand{display:flex;align-items:center;gap:2.6mm}
+.mark{width:8.4mm;height:8.4mm;border:.4mm solid currentColor;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:2.7mm;font-weight:600;letter-spacing:.2mm;flex:none}
+.brand b{font-size:3.4mm;font-weight:600;letter-spacing:-.04mm;display:block;line-height:1.2}
+.brand span{font-size:2.35mm;font-weight:300;color:var(--muted);letter-spacing:.1mm}
+
+.eyebrow{font-size:2.2mm;font-weight:500;letter-spacing:.75mm;text-transform:uppercase;color:var(--brassT);
+  display:flex;align-items:center;gap:2.4mm}
+.eyebrow::before{content:"";width:6mm;height:.25mm;background:currentColor;opacity:.6}
+h2{font-size:7.4mm;font-weight:500;line-height:1.06;letter-spacing:-.3mm;margin-top:3.2mm}
+.pnum{position:absolute;bottom:7mm;right:var(--m);font-size:2.2mm;color:var(--muted);letter-spacing:.3mm}
+.dark .pnum{color:var(--mutedD)}
+
+/* ---- 1 cover ---- */
+.cover .pad{flex:1;display:flex;flex-direction:column}
+.cover h1{margin-top:auto;font-size:11.6mm;font-weight:500;line-height:.99;letter-spacing:-.52mm}
+.cover .lead{margin-top:4.6mm;font-size:3.65mm;font-weight:300;line-height:1.45;color:var(--muted);max-width:108mm}
+.cover .who{margin-top:7mm;padding-top:3.6mm;border-top:.25mm solid var(--line);
+  display:flex;justify-content:space-between;align-items:baseline;font-size:3mm}
+.cover .who b{font-weight:500}
+.cover .who span{color:var(--muted)}
+.cover .hero{flex:none;height:66.7mm;width:100%;object-fit:cover}
+
+/* ---- 2 letter + services ---- */
+.letter{margin-top:6mm;font-size:4.15mm;line-height:1.5;letter-spacing:-.05mm;color:var(--ink)}
+.letter p+p{margin-top:3.6mm}
+.letter .soft{color:var(--muted)}
+.sig{margin-top:6mm;font-size:3.6mm}
+.sig b{font-weight:500;display:block}
+.sig span{color:var(--muted);font-size:3mm}
+.svc{margin-top:auto;border-top:.25mm solid var(--line)}
+.svc li{display:grid;grid-template-columns:8mm 1fr;gap:2mm;padding:3.2mm 0;border-bottom:.25mm solid var(--line)}
+.svc .n{font-size:2.4mm;font-weight:500;color:var(--brassT);letter-spacing:.4mm;padding-top:.6mm}
+.svc b{display:block;font-size:3.6mm;font-weight:500;letter-spacing:-.08mm;margin-bottom:.9mm}
+.svc p{font-size:2.8mm;line-height:1.45;color:var(--muted)}
+.p2 .pad{flex:1;display:flex;flex-direction:column;padding-bottom:13mm}
+.p2 h2{font-size:9.4mm;margin-top:4mm}
+
+/* ---- 3 gallery ---- */
+.p3{background:var(--paper2)}
+.p3 .lead3{margin-top:2.6mm;font-size:3mm;line-height:1.45;color:var(--muted);max-width:100mm}
+.grid{margin-top:5.5mm;display:grid;grid-template-columns:1fr 1fr;gap:3.2mm 3.2mm}
+.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.5mm;background:var(--line)}
+.ph figcaption{margin-top:1.4mm;font-size:2.25mm;line-height:1.35;color:var(--muted)}
+
+/* ---- 4 process + contact ---- */
+.dark{background:var(--deep);color:var(--paper)}
+.dark .eyebrow{color:var(--brassS)}
+.p4 .pad{flex:1;display:flex;flex-direction:column;padding-bottom:13mm}
+.steps{margin-top:5.5mm;display:grid;gap:0;border-top:.25mm solid var(--lineD)}
+.steps li{display:grid;grid-template-columns:8mm 1fr;gap:2mm;padding:4.6mm 0;border-bottom:.25mm solid var(--lineD)}
+.steps .n{font-size:2.4mm;font-weight:500;color:var(--brassS);letter-spacing:.4mm;padding-top:.6mm}
+.steps b{display:block;font-size:4.2mm;font-weight:500;margin-bottom:1.2mm}
+.steps p{font-size:3.2mm;line-height:1.45;color:var(--mutedD)}
+.contact{margin-top:auto}
+.contact h3{font-size:6.2mm;font-weight:500;line-height:1.1;letter-spacing:-.24mm}
+.contact .tel{display:block;margin-top:4.5mm;font-size:9.6mm;font-weight:500;letter-spacing:-.4mm;line-height:1;color:#fff}
+.contact .note{margin-top:2.6mm;font-size:2.9mm;color:var(--mutedD)}
+.card{margin-top:6.5mm;padding-top:4mm;border-top:.25mm solid var(--lineD);
+  display:grid;grid-template-columns:1fr 1fr;gap:3mm;font-size:2.8mm;line-height:1.55;color:var(--mutedD)}
+.card b{display:block;color:var(--paper);font-weight:500;font-size:3.2mm;margin-bottom:.6mm}
+</style>
+</head>
+<body>
+
+<!-- 1 — obálka -->
+<section class="page cover">
+  <div class="pad">
+    <div class="brand">
+      <div class="mark">CY</div>
+      <div><b>Carib Yacht Sailing</b><span>Lodní čalounění &amp; interiéry · Brno</span></div>
+    </div>
+    <h1>Lodní čalounění, interiéry a&nbsp;servis.</h1>
+    <p class="lead">Kapotáže, matrace, nábytek na míru a příprava lodí na sezonu. Zaměříme přímo u&nbsp;vaší lodi, vyrobíme v&nbsp;dílně a osadíme na místě.</p>
+    <div class="who"><b>Ing. Pavel Strašil</b><span>+420 737 168 072</span></div>
+  </div>
+  <img class="hero" src="../assets/img/salon.jpg" alt="">
+</section>
+
+<!-- 2 — představení + služby -->
+<section class="page p2">
+  <div class="pad">
+    <p class="eyebrow">Představení</p>
+    <h2>Dobrý den,</h2>
+    <div class="letter">
+      <p>jmenuji se Pavel Strašil a ve firmě Carib Yacht Sailing se staráme o&nbsp;lodě. O&nbsp;všechno, co se na nich šije, co je na nich ze dřeva, a o&nbsp;to, co je potřeba udělat před sezonou a po ní.</p>
+      <p class="soft">Nic neprodáváme z&nbsp;katalogu. Míry bereme přímo na palubě a každý díl vyrábíme tak, aby na vaší lodi seděl. Když budete potřebovat nový sprayhood, přečalounit salon nebo jen připravit loď na jaro, stačí mi zavolat.</p>
+    </div>
+    <div class="sig"><b>Pavel Strašil</b><span>Carib Yacht Sailing s.r.o.</span></div>
+
+    <ul class="svc">
+      <li><span class="n">01</span><div><b>Čalounění a plachtové práce</b>
+        <p>Matrace, sedačky a opěráky. Kapotáže, bimini, sprayhoody a&nbsp;zimní plachty z&nbsp;materiálů, které snesou sůl i&nbsp;UV.</p></div></li>
+      <li><span class="n">02</span><div><b>Interiéry a truhlařina</b>
+        <p>Nábytek, obložení, teakové podlahy a úložné prostory na míru. Opravy poškozeného dřeva a&nbsp;dýhy.</p></div></li>
+      <li><span class="n">03</span><div><b>Servis a údržba</b>
+        <p>Zazimování a odzimování, broušení trupu, antifouling, leštění gelcoatu a&nbsp;kontrola před sezonou.</p></div></li>
+    </ul>
+  </div>
+  <span class="pnum">2 / 4</span>
+</section>
+
+<!-- 3 — ukázky práce -->
+<section class="page p3">
+  <div class="pad">
+    <p class="eyebrow">Z dílny</p>
+    <h2>Ukázky práce</h2>
+    <p class="lead3">Část fotek je z&nbsp;dílenského archivu. Nechali jsme je, jak jsou.</p>
+    <div class="grid">
+      <figure class="ph"><img src="../assets/img/kapotaz.jpg" alt=""><figcaption>Kapotáž kokpitu šitá na míru</figcaption></figure>
+      <figure class="ph"><img src="../assets/img/salon-retro.jpg" alt=""><figcaption>Přečalounění salonu</figcaption></figure>
+      <figure class="ph"><img src="../assets/img/kuchynka.jpg" style="object-position:center 35%" alt=""><figcaption>Kuchyňka a obložení na míru</figcaption></figure>
+      <figure class="ph"><img src="../assets/img/trup-stavba.jpg" alt=""><figcaption>Trup po nástřiku, před spuštěním na vodu</figcaption></figure>
+      <figure class="ph"><img src="../assets/img/trup-strikani.jpg" alt=""><figcaption>Broušení a stříkání trupu</figcaption></figure>
+      <figure class="ph"><img src="../assets/img/dilna-siti.jpg" alt=""><figcaption>Z archivu dílny, šití na průmyslovém Singeru</figcaption></figure>
+    </div>
+  </div>
+  <span class="pnum">3 / 4</span>
+</section>
+
+<!-- 4 — postup + kontakt -->
+<section class="page p4 dark">
+  <div class="pad">
+    <p class="eyebrow">Jak to probíhá</p>
+    <h2>Tři kroky</h2>
+    <ul class="steps">
+      <li><span class="n">01</span><div><b>Zavoláte</b><p>Řeknete, co loď potřebuje a kde kotví. Hned si uděláme představu o&nbsp;rozsahu a ceně.</p></div></li>
+      <li><span class="n">02</span><div><b>Přijedu a zaměřím</b><p>Vezmu míry přímo na lodi, ukážu vzorky látek a dřeva a domluvíme termín.</p></div></li>
+      <li><span class="n">03</span><div><b>Vyrobíme a osadíme</b><p>Díly vyrobíme v&nbsp;dílně, přivezeme a osadíme na místě. Nemusíte být u toho.</p></div></li>
+    </ul>
+
+    <div class="contact">
+      <h3>Řekněte mi, co vaše loď potřebuje.</h3>
+      <span class="tel">+420 737 168 072</span>
+      <p class="note">Konzultace i cenová nabídka jsou nezávazné.</p>
+      <div class="card">
+        <div><b>Ing. Pavel Strašil</b>Carib Yacht Sailing s.r.o.<br>IČO 28293401</div>
+        <div><b>Dílna a sídlo</b>Šeříkova 32<br>637 00 Brno</div>
+      </div>
+    </div>
+  </div>
+  <span class="pnum">4 / 4</span>
+</section>
+
+</body>
+</html>
